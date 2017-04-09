@@ -1,5 +1,10 @@
 # CSO Activity Processing System
 
+1. [The System](#the-system)
+2. [System Users](#system-users)
+3. [Business Processes Covered](#business-processes-covered)
+4. [System Objectives](#system-objectives)
+
 ## The System
 
 The **CSO Activity Processing System** is a system which processes, checks, and approves pre-activity requirements submitted by various student organizations from De La Salle University. _add more_
@@ -31,4 +36,15 @@ abc
 
 ### Data Requirements
 
+abc
+
+
+***
+
+## System Objectives
+
+### General Objective
+abc
+
+### Specific Objectives
 abc
