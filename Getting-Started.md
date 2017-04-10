@@ -1,5 +1,8 @@
 # Getting Started
 
+1. [How to run](#how-to-run)
+2. [Log in](#log-in)
+
 ## How to run
 
 On the current version of the system, the user must have XAMPP and MySQL installed in their terminals to run the web application, as well as an Internet connection and a web browser.  The user must also download the system file **CodeIgniter_SWENGG**.
