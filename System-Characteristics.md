@@ -1,5 +1,12 @@
 # System Characteristics
 
+1. [Characteristics](#characteristics)
+2. [Framework](#framework)
+3. [UML](#uml)
+4. [ERD](#erd)
+
+***
+
 ## Characteristics
 
 As per the Software Requirements Specification, the system characteristics are the following:
