@@ -105,6 +105,8 @@ The software aims to provide a system that processes, checks, and approves submi
 * To reduce errors and inconsistencies in handling forms;
 * To eliminate redundancy in the information in filling up of forms.
 
+***
+
 ## System Framework
 ### Models
 * Account_model.php
