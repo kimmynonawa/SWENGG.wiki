@@ -3,8 +3,9 @@
 1. [The System](#the-system)
 2. [System Users](#system-users)
 3. [Business Processes Covered](#business-processes-covered)
-4. [Identified Problem Areas](identified-problem-areas)
+4. [Identified Problem Areas](#identified-problem-areas)
 5. [System Objectives](#system-objectives)
+6. [System Framework](#system-framework)
 
 ## The System
 
