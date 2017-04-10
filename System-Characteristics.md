@@ -30,20 +30,12 @@ CodeIgniter is a rapid development framework for building websites with PHP. It 
 
 ### Models
 * Account_model
-* Activity_model
-* ApprovalTrademark_model
-* ContestMechanics_model
 * Download_model
-* EquipmentPermit_model
-* FoodPermit_model
 * Gosm_model
+* index
 * Notification_model
 * Org_model
-* p_forms_model
-* PPR_model
 * PreActivity_model
-* PreActivityDonwload
-* PreActivityView_model
 * ViewPreActs_model
 
 ### Views
