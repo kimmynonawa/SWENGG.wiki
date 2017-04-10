@@ -1,4 +1,4 @@
-# The Development Team
+
 
 1. [Project Manager](#project-manager)
 2. [Business Analysts](#business-analysts)
