@@ -1,5 +1,5 @@
 # System Functionalities
-***
+
 ## CSO
 1. Log in
 - with encryption
