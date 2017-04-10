@@ -19,4 +19,3 @@ CSO, the master user, can create accounts for the student organizations, in whic
 ![](https://scontent-sin6-1.xx.fbcdn.net/v/t35.0-12/17887666_10202972803356494_2098423617_o.png?oh=6b2bde43d9572ae3ae6106c86ad33016&oe=58EDDA43)
 
 The student organizations may then use the given credentials in order to log in.
-- END -
