@@ -2,8 +2,19 @@
 
 ## How to run
 
-abc
+On the current version of the system, the user must have XAMPP and MySQL installed in their terminals to run the web application, as well as an Internet connection and a web browser.  The user must also download the system file **CodeIgniter_SWENGG**.
 
+Afterwards, the user must configure the **httpd.conf** configuration file, which may be found as shown below:
+
+![](https://scontent-sin6-1.xx.fbcdn.net/v/t34.0-12/17857980_10202972834717278_739097775_n.png?oh=ec81dd1fdccaaa5b72704d07fdf224e5&oe=58EDA284)
+
+The user must look for the **documentroot** settings, and set the path to the folder just before the **index.php** file inside the CodeIgniter folder, as seen below:
+
+![](https://scontent-sin6-1.xx.fbcdn.net/v/t34.0-12/17857963_10202972837397345_458740841_n.png?oh=f16f1e7138b811e23f7ab386a3088736&oe=58EDDFF6)
+
+Once the **documentroot** has been set to the proper file path, the user may access the system by entering the address in a web browser as seen below:
+
+![](https://scontent-sin6-1.xx.fbcdn.net/v/t34.0-12/17841608_10202972845117538_378882535_n.png?oh=882de939d908fe7dad01d1a3224b9da4&oe=58EDBB7C)
 
 ***
 
