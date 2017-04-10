@@ -3,6 +3,7 @@
 1. [Project Manager](#project-manager)
 2. [Business Analysts](#business-analysts)
 3. [Quality Assurance Team](#quality-assurance-team)
+4. [Developers](#developers)
 
 ## Project Manager
 The project manager is in charge of weekly planning and monitoring of team’s progress. All versions of the schedule must be documented. They are also an effective analysts. 
