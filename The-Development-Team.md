@@ -1,43 +1,42 @@
 # The Development Team
 
 ## Project Manager
+The project manager is in charge of weekly planning and monitoring of team’s progress. All versions of the schedule must be documented. They are also an effective analysts. 
 
-insert description of role here
-
-_deanne's full name - **Project Manager**_
+_Deanne Cayne Baldemor - **Project Manager**_
 
 ***
 
 ## Business Analysts
 
-insert description of role here
+Analysts are responsible for the software’s usability and are expected to elicit requirements, write specifications and analyze the business process.
 
-_member 1 - **Team Lead**_
+_Alexander Jr. Espiritu - **Team Lead**_
 
-_member 2_
+_Ana Francesca Nicole Laid_
 
-_member 3_
+_Marc Glennrick Tanenggee_
 
 ***
 
 ## Quality Assurance
 
-insert description of role here
+Quality Assurance Team is responsible for the software’s robustness and reliability. It’s a question of who (testers or users?) and when (early or late?) were the defects found?. They are required to come up with a test plan which includes test cases and scripts. The test plan may be a document but the QA team is assessed on the testing process conducted by the entire team. 
 
-_member 1 - **Team Lead**_
+_Aliana Magtoto - **Team Lead**_
 
-_member 2_
+_Francis Sean Anthony Coronel_
 
-_member 3_
+_Veejay Rexel Banda_
 
 ***
 
 ## Developers
 
-insert description of role here
+Developers are responsible for the overall software design and are expected to maintain the source code’s quality by setting standards. They are also expected to document relevant technical design details. 
 
-_member 1 - **Team Lead**_
+_Kim Onate - **Team Lead**_
 
-_member 2_
+_Jan Pauline Mae Ordenes_
 
-_member 3_
+_Cathrina Eloisa Tan_
