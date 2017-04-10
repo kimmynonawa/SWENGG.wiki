@@ -1,4 +1,4 @@
-# System Functionalities
+
 
 1. [CSO](#cso)
 2. [Student Organizations](#student-organizations)
