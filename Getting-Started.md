@@ -1,4 +1,3 @@
-# Getting Started
 
 1. [How to run](#how-to-run)
 2. [Log in](#log-in)
