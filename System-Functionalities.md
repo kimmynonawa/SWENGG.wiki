@@ -1,5 +1,8 @@
 # System Functionalities
 
+1. [CSO](#cso)
+2. [Student Organizations](#student-organizations)
+
 ## CSO
 **1. Log-in**
 - with encryption
