@@ -1,5 +1,9 @@
 # The Development Team
 
+1. [Project Manager](#project-manager)
+2. [Business Analysts](#business-analysts)
+3. [Quality Assurance Team](#quality-assurance-team)
+
 ## Project Manager
 The project manager is in charge of weekly planning and monitoring of team’s progress. All versions of the schedule must be documented. They are also an effective analysts. 
 
@@ -19,7 +23,7 @@ _Marc Glennrick Tanenggee_
 
 ***
 
-## Quality Assurance
+## Quality Assurance Team
 
 Quality Assurance Team is responsible for the software’s robustness and reliability. It’s a question of who (testers or users?) and when (early or late?) were the defects found?. They are required to come up with a test plan which includes test cases and scripts. The test plan may be a document but the QA team is assessed on the testing process conducted by the entire team. 
 
