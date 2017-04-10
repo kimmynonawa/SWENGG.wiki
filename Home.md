@@ -39,9 +39,9 @@ The APS team is given a lead time of three to five working days to verify whethe
 If the organization does not comply with all the necessary requirements, the pre-activity forms submitted will be pended. It is up to the organization whether they will re-submit or decide not to push through with the activity. Should the organization decide not to push through, deductions will be incurred on their organization grade.
 
 ### BPMN
+![](https://scontent-sin6-1.xx.fbcdn.net/v/t35.0-12/17837376_120300003081005931_1600445153_o.jpg?oh=acc062cd1420d0a99590d28d9c7f6776&oe=58EDCE99)
 
-bat ayaw lumabas ng images pota
-![](https://l.facebook.com/l.php?u=https%3A%2F%2Fcdn.fbsbx.com%2Fv%2Ft59.2708-21%2F17272796_1295265403876651_5046968550011437056_n.pdf%2FAPS-11.pdf%3Foh%3D7c13f4494b2f2f3a2311a53e918401dc%26oe%3D58EDAF9A%26dl%3D1&h=ATMaFilrOy_zSN83OofKXjDZgrmtgt8JTScN3IKR9Ine3-6qHNBO4dznGVcIH1DZkxCYP01voypdkG_E1HQd54uKTxuUDD6YRHZmQ2sLDIFWefDfBmdKqGOVvzvov4enG4hXldU)
+![](https://scontent-sin6-1.xx.fbcdn.net/v/t35.0-12/17887190_120300003080986410_1666620100_o.jpg?oh=61ad485e3ed6735e2dad0629d3f244bd&oe=58EEBAFC)
 
 ### Input Forms
 
