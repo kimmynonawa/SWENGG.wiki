@@ -101,5 +101,5 @@ The software aims to provide a system that processes, checks, and approves submi
 * To provide a facility for viewing all activities of organizations upon submission of requirements;
 * To provide a calendar of an organization's upcoming activities;
 * To provide a pre-activity form completion guided with instructions and predefined information from other related forms;
-* To reduce errors and consistencies in handling forms;
+* To reduce errors and inconsistencies in handling forms;
 * To eliminate redundancy in the information in filling up of forms.
