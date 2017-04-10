@@ -9,7 +9,8 @@
 
 ## The System
 
-The **CSO Activity Processing System** is a system which processes, checks, and approves pre-activity requirements submitted by various student organizations from De La Salle University. _add more_
+The **CSO Activity Processing System** is a system which processes, checks, and approves pre-activity requirements submitted by various student organizations from De La Salle University. This includes the accomplishment of the forms such as A-Form (Activity Approval Form), PPR (Project Proposal Request), Application for Use of Trademark, Approval Sheet for Minor publications, List of Participants, Approval in Changes in Activity Details, Food Entry Permit, and Special Permit for Campus Access. 
+_add more_
 
 ***
 
@@ -41,6 +42,7 @@ If the organization does not comply with all the necessary requirements, the pre
 ### BPMN
 
 bat ayaw lumabas ng images pota
+![](C:\Users\Jeffrey\Downloads\APS-1(1).pdf)
 
 ### Input Forms
 
