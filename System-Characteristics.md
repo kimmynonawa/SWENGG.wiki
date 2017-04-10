@@ -24,7 +24,10 @@ The system will be operated with a database which stores data from the forms in 
 
 
 ## Framework
-### Code Igniter
+### CodeIgniter
+
+CodeIgniter is a rapid development framework for building websites with PHP. It is based on Model-View-Controller (MVC) development pattern which is a kind of software architectural pattern that separates the data or logic of the application, user inputs, and representation of the information. According to tutorials point, CodeIgniter was created by EllisLab, but is now a project of the British Columbia Institute of Technology. 
+
 ### Models
 * Account_model
 * Activity_model
