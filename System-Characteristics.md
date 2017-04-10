@@ -129,19 +129,12 @@ CodeIgniter is a rapid development framework for building websites with PHP. It 
 
 ### Controllers
 * Account
-* Cathy
-* Cso
-* Download
+* Check
 * DownloadPreacts
 * Gosm
 * Notif
 * Org
-* P_forms_controller
-* Pauline
-* PPR
 * PreActivity
-* PreActivityView
-* ViewPreActivity
 * ViewPreActs
 
 
