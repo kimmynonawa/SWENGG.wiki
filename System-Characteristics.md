@@ -1,4 +1,3 @@
-# System Characteristics
 
 1. [Characteristics](#characteristics)
 2. [Framework](#framework)
